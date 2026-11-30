@@ -135,7 +135,7 @@
       </div>
       <div class="co-line muted">
         <span>Shipping</span>
-        <span id="checkout-shipping">FREE</span>
+        <span id="checkout-shipping">$0.00</span>
       </div>
       <div class="co-total">
         <span>Total</span>
@@ -280,7 +280,7 @@
     const shipping = getShippingCost();
     const discount = calcDiscount();
 
-    shippingEl.textContent = shipping === 0 ? 'FREE' : '$' + shipping.toFixed(2);
+    shippingEl.textContent = '$' + shipping.toFixed(2);
 
     if (discount > 0 && appliedPromo) {
       discountLine.style.display = 'flex';
