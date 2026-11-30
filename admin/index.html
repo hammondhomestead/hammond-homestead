@@ -452,7 +452,7 @@ Each blank line creates a new paragraph on the page."></textarea>
 
     <div class="settings-row">
       <div class="settings-label"><h4>Announcement Bar Text</h4><p>Shown at the top of every page</p></div>
-      <input type="text" class="settings-input" id="setting-announcement" placeholder="Free shipping over $50...">
+      <input type="text" class="settings-input" id="setting-announcement" placeholder="Handmade in Nashville, MI...">
     </div>
 
 
@@ -1126,7 +1126,7 @@ function openSettings(){
 function closeSettings(){document.getElementById('settings-modal').classList.remove('open');}
 
 function loadSettingsValues(){
-  document.getElementById('setting-announcement').value=localStorage.getItem('hh_announcement')||'Free shipping on orders over $50 · Handmade in Nashville, MI · Secure checkout';  const savedResendKey=localStorage.getItem('hh_resend_key')||'';document.getElementById('setting-resend-key').value=savedResendKey;document.getElementById('setting-resend-key').placeholder=savedResendKey?'Key saved ✓ (paste new one to update)':'re_••••••••';
+  document.getElementById('setting-announcement').value=localStorage.getItem('hh_announcement')||'Handmade in Nashville, MI · Secure checkout';  const savedResendKey=localStorage.getItem('hh_resend_key')||'';document.getElementById('setting-resend-key').value=savedResendKey;document.getElementById('setting-resend-key').placeholder=savedResendKey?'Key saved ✓ (paste new one to update)':'re_••••••••';
   document.getElementById('setting-store-email').value=localStorage.getItem('hh_store_email')||'';
   const isClosed=localStorage.getItem('hh_store_closed')==='true';
   document.getElementById('setting-store-closed').checked=isClosed;
