@@ -325,9 +325,7 @@
     onClick() { if (!validateForm()) return false; },
 
     createOrder(data, actions) {
-      const discount = calcDiscount();
-      const subtotal = cartTotal();
-      const total = Math.max(0.01, subtotal - discount);
+      const total = Math.max(0.01, getFinalTotal());
       return actions.order.create({
         purchase_units: [{
           description: 'Hammond Homestead Order',
